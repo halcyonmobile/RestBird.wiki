@@ -17,7 +17,7 @@ struct SignIn: DataRequest {
 
 Now use your network client to execute requests.
 
-```
+```swift
 let request = SignIn(email: "john-doe@acme.inc", password: "123456")
 networkClient.execute(request: request, completion: { result: Result<Authentication> in 
     print(result)
